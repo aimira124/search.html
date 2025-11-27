@@ -1,0 +1,35 @@
+form{
+    width: 100%;
+    float: right;
+    display: flex;
+}
+
+input{
+    padding: 10px 20px;
+    border: 1px;
+    font-size: 20px;
+}
+
+.search{
+    width: 100%;
+}
+
+.button{
+    width: 25%;
+    background-color: cadetblue;
+    color: white;
+}
+
+.button:hover{
+    cursor: pointer;
+    background-color: aliceblue;
+    color: rgb(11, 11, 151);
+}
+
+.img_button{
+    height: 2em;
+    position: relative;
+}
+.img_button:hover{
+    cursor: pointer;
+}
